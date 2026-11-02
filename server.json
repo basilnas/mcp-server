@@ -1,8 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.adwhispr/adwhispr",
-  "description": "Research any brand's ads, clone their proven winners, launch on Google and TikTok \u2014 from chat.",
-  "version": "1.0.0",
+  "description": "Manage and optimize your ads on Meta, Google, TikTok, X, ChatGPT Ads, Reddit and LinkedIn from chat.",
+  "version": "1.1.0",
   "websiteUrl": "https://adwhispr.com",
   "remotes": [
     {
